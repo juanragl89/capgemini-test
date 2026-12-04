@@ -49,15 +49,15 @@ public class UserService {
         String dni = request.getDni();
         boolean emailExist = userRepository.existsByEmail(email);
         if (emailExist) {
-            throw new ResponseStatusException(HttpStatus.CONFLICT, "error validation email already exist");
+            throw new ResponseStatusException(HttpStatus.CONFLICT, "error validation email");
         }
         boolean dniExist = userRepository.existsByDni(dni);
         if (dniExist) {
-            throw new ResponseStatusException(HttpStatus.CONFLICT, "error validation dni already exist");
+            throw new ResponseStatusException(HttpStatus.CONFLICT, "error validation dni");
         }
         boolean phoneExist = userRepository.existsByPhone(phone);
         if (phoneExist) {
-            throw new ResponseStatusException(HttpStatus.CONFLICT, "error validation phone already exist");
+            throw new ResponseStatusException(HttpStatus.CONFLICT, "error validation phone");
         }
         CheckDniRequest dniRequest = new CheckDniRequest(dni);
         try {
