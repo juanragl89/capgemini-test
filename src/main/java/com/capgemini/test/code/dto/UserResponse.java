@@ -6,11 +6,11 @@ import lombok.Setter;
 @Getter
 @Setter
 public class UserResponse {
-    Long id;
-    String name;
-    String email;
-    String dni;
-    String phone;
-    String role;
-    Long roomId;
+    private Long id;
+    private String name;
+    private String email;
+    private String dni;
+    private String phone;
+    private String role;
+    private Long roomId;
 }
